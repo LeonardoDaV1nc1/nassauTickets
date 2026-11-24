@@ -1,0 +1,25 @@
+{
+  "name": "nassautickets-backend",
+  "version": "1.0.0",
+  "description": "API REST do Sistema de Controle de Atendimento para Laboratório de Análises Clínicas (nassauTickets)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node src/tests/businessRules.test.js"
+  },
+  "keywords": [
+    "laboratorio",
+    "triagem",
+    "atendimento",
+    "nassautickets",
+    "senhas"
+  ],
+  "author": "Equipe nassauTickets",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.1"
+  }
+}
