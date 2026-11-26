@@ -11,9 +11,8 @@
 | **Leonardo da Vinci Leite Xavier** | `01895087` | **Scrum Master** |
 | **Danillo da Silva Gomes** | `01799496` | **Desenvolvedor** |
 | **Tiago Henrique Gonçalves de Souza** | `01905070` | **Desenvolvedor** |
-| **Maria Eduarda da Silva Santos** | `01929385` | **Documentador** |
+| **Marcos Avelino Martins** | `01050428` | **Documentador** |
 | **Victo Diogo Figueiredo de Andrade** | `01910545` | **Testador** |
-| **Marcos Avelino Martins** | `01050428` | **Desenvolvedor** |
 
 ---
 
