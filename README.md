@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/78a5d4f4-1b20-465c-bfe4-2c674d624f7b
+
+
+
 # 🎫 nassauTickets • Sistema de Controle de Atendimento Laboratorial
 
 > **Fase 2 - FINAL:** Sistema de Controle, Triagem e Gestão de Atendimento para Laboratório de Análises Clínicas, desenvolvido com arquitetura cliente-servidor, interface web reativa em React, backend RESTful de alta performance, síntese de voz (TTS) para chamadas e auditoria gerencial completa.
